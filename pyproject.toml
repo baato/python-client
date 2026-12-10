@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [
-    { name = "Baato", email = "info@baato.io" },
+    { name = "Baato", email = "support@baato.io" },
 ]
 keywords = ["baato", "maps", "geocoding", "directions", "nepal", "api"]
 classifiers = [

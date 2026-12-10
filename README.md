@@ -1,5 +1,7 @@
 # Baato Python Library
 
+[![Baato](https://user-images.githubusercontent.com/24504319/183284839-082b8253-2e75-4487-bcf5-8d1475f2e85f.png)](https://baato.io/)
+
 ![Build](https://github.com/baato/python-client/actions/workflows/baato_test.yml/badge.svg)
 ![Supported](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
@@ -87,13 +89,6 @@ All client errors inherit from `BaatoError`:
 - `BaatoAPIError`: Other HTTP 4xx/5xx or API error responses (`status_code`, `message`, `payload`).
 - `BaatoNetworkError`: Network timeouts or transport-level failures.
 
-## Development
+## Contributing
 
-This project uses `uv` and `hatchling` with a `src/` layout:
-
-```bash
-uv sync
-uv run ruff check src tests
-uv run mypy src tests
-uv run pytest
-```
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, testing, and pull request guidelines.
