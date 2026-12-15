@@ -48,7 +48,7 @@ def _validate_timeout(timeout: float) -> float:
 def _format_value(value: Any) -> QueryParamValue:
     if isinstance(value, bool):
         return "true" if value else "false"
-    if isinstance(value, (str, int, float)):
+    if isinstance(value, str | int | float):
         return value
     return str(value)
 
@@ -199,9 +199,7 @@ class _BaseBaatoClient:
 
         if not isinstance(payload, dict):
             if response.is_error:
-                raise BaatoAPIError(
-                    response.status_code, response.reason_phrase, payload=payload
-                )
+                raise BaatoAPIError(response.status_code, response.reason_phrase, payload=payload)
             raise BaatoAPIError(
                 response.status_code, "Unexpected non-object JSON response", payload=payload
             )

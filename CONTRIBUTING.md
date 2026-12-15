@@ -11,6 +11,7 @@ This project uses `uv` and `hatchling` with a `src/` layout (Python 3.10+).
    git clone git@github.com:baato/python-client.git
    cd python-client
    uv sync
+   uv run pre-commit install
    ```
 
 2. Run linting, type-checking, and tests before opening a pull request:
