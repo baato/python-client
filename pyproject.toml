@@ -38,7 +38,6 @@ Issues = "https://github.com/baato/python-client/issues"
 [dependency-groups]
 dev = [
     "mypy>=1.11.0",
-    "pre-commit>=4.0.0",
     "pytest>=8.0.0",
     "pytest-asyncio>=0.24.0",
     "respx>=0.21.0",
